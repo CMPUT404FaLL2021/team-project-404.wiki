@@ -5,7 +5,7 @@ Method: ```OPTIONS``` ```GET```
 
 Description: Get the list of authors
 
-Example:
+Example Response:
 
 ```
 {
@@ -32,7 +32,7 @@ Method:  ```GET```
 
 Description: Get an author by  author’s ID
 
-Example:
+Example Response:
 
 ```
 {
@@ -46,7 +46,7 @@ Method:  ```POST```
 
 Description: Update the author’s information by specific ID
 
-Example:
+Example Response:
 
 ```
 {
@@ -63,7 +63,7 @@ Method:  ```GET```
 
 Description: Get all followers of this author
 
-Example:
+Example Response:
 
 ```
 {
@@ -85,7 +85,7 @@ Method:  ```GET```
 
 Description: Get the profile of the specific follower of this author by the follower’s id
 
-Example:
+Example Response:
 
 ```
 {
@@ -99,7 +99,7 @@ Method:  ```PUT```
 
 Description: Add a follower by his/her id to the author
 
-Example:
+Example Response:
 
 ```
 {
@@ -113,7 +113,7 @@ Method:  ```DELETE```
 
 Description: Delete a follower of this author
 
-Example:
+Example Response:
 
 ```
 {
@@ -127,7 +127,7 @@ Method:  ```POST```
 
 Description: Let this author(author_id) follows the follower(follows_id)
 
-Example:
+Example Response:
 ```
 {
     "type": "Follow",
@@ -152,7 +152,7 @@ Method:  ```POST```
 
 Description: Let this author(author_id) follows the follower(follows_id)
 
-Example:
+Example Response:
 
 ```
 {
@@ -178,7 +178,7 @@ Method:  ```GET```
 
 Description: Get all posts according to author id
 
-Example:
+Example Response:
 ```
 [
     {
@@ -209,7 +209,7 @@ Method:  ```GET```
 
 Description: Get the specific post of an author
 
-Example:
+Example Response:
 ```
 {
     "type": "post",
@@ -235,7 +235,7 @@ Method:  ```POST```
 
 Description: Update the information of a post by post id
 
-Example:
+Example Response:
 
 ```
 {
@@ -264,7 +264,7 @@ Method:  ```PUT```
 
 Description: Create a new post and its post id equal to the post id in URL
 
-Example:
+Example Response:
 
 ```
 {
@@ -292,7 +292,7 @@ Method:  ```DELETE```
 
 Description: Delete an existing post by post id
 
-Example:
+Example Response:
 ```
 {
     "success": "Delete successfully"
@@ -306,7 +306,7 @@ Method:  ```GET```
 
 Description: Get all comments of a post
 
-Example:
+Example Response:
 
 ```
 [
@@ -326,8 +326,62 @@ Example:
 ```
 ***
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/<uuid:author_id>/posts/<uuid:post_id>/likes/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/<uuid:author_id>/inbox/```
+
+Method: ```GET```
+
+Description: Get which author likes this post
+
+Example Response:
+
+```
+[
+    {
+        "summary": "zack likes your post.",
+        "type": "Like",
+        "author": {
+            "type": "author",
+            "id": "e4993c28-d07b-45d8-ab1f-7883187b18dd",
+            "displayName": "zack",
+            "url": "http://cmput404-team13-socialapp.herokuapp.com/author/<django.db.models.fields.UUIDField>",
+            "host": "http://cmput404-team13-socialapp.herokuapp.com"
+        },
+        "object": "df53d3ec-7bad-4017-8dd7-d7137cecd29d"
+    }
+]
+```
 ***
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/<uuid:author_id>/likes/```
+
+Method: ```GET```
+
+Description: Get what the author liked
+
+Example Response:
+
+```
+[
+    {
+        "type": "post",
+        "title": "Test Post",
+        "id": "df53d3ec-7bad-4017-8dd7-d7137cecd29d",
+        "description": "This is a test",
+        "contentType": "PLAIN",
+        "content": "test4test",
+        "author": {
+            "type": "author",
+            "id": "8bd63e05-7d89-4157-aa6f-7017108c953b",
+            "displayName": "hbr",
+            "url": "http://cmput404-team13-socialapp.herokuapp.com/author/<django.db.models.fields.UUIDField>",
+            "host": "http://cmput404-team13-socialapp.herokuapp.com"
+        },
+        "count": 0,
+        "comment": [],
+        "published": "2021-11-24T14:51:56.330450Z",
+        "visibility": "PUBLIC",
+        "unlisted": false
+    }
+]
+```
+***
+URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/<uuid:author_id>/inbox/```
 ***

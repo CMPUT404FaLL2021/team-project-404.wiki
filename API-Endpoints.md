@@ -384,4 +384,39 @@ Example Response:
 ```
 ***
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/<uuid:author_id>/inbox/```
+
+Method: ```GET```
+
+Description: Get information from Inbox
+
+Example Response:
+
+```
+{
+    "type": "inbox",
+    "author": "8bd63e05-7d89-4157-aa6f-7017108c953b",
+    "items": [
+        {
+            "type": "post",
+            "title": "test inbox",
+            "id": "42f4daad-4bbd-4de4-9435-84556a85c940",
+            "description": "no",
+            "contentType": "PLAIN",
+            "content": "????",
+            "author": {
+                "type": "author",
+                "id": "e4993c28-d07b-45d8-ab1f-7883187b18dd",
+                "displayName": "zack",
+                "url": "http://cmput404-team13-socialapp.herokuapp.com/author/<django.db.models.fields.UUIDField>",
+                "host": "http://cmput404-team13-socialapp.herokuapp.com"
+            },
+            "count": 0,
+            "comment": [],
+            "published": "2021-11-24T15:22:19.731052Z",
+            "visibility": "FRIENDS",
+            "unlisted": false
+        }
+    ]
+}
+```
 ***

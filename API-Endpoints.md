@@ -440,7 +440,7 @@ Example Response:
 
 ```
 {
-    "message": "Deleted"
+    "message": "Success"
 }
 ```
 ***

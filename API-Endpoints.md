@@ -431,4 +431,13 @@ Example Response:
     "message": "Deleted"
 }
 ```
+
+Method: ```POST```
+
+Description: Add post/like/friend request/ message in this author's inbox
+
+Example Response:
+
+```
+```
 ***

@@ -439,5 +439,8 @@ Description: Add post/like/friend request/ message in this author's inbox
 Example Response:
 
 ```
+{
+    "message": "Deleted"
+}
 ```
 ***

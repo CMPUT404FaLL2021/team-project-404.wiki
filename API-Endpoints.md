@@ -419,4 +419,16 @@ Example Response:
     ]
 }
 ```
+
+Method: ```DELETE```
+
+Description: Delete all the inbox messages of this author
+
+Example Response: 
+
+```
+{
+    "message": "Deleted"
+}
+```
 ***

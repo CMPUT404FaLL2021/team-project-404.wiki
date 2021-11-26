@@ -1,4 +1,13 @@
 # API Document Team - 13
+
+## Swagger docs
+
+https://cmput404-team13-socialapp.herokuapp.com/swagger/
+
+Some endpoints are duplicated to allow trailing slashes to be handled, also there are some internal endpoints reflected there, this is more of a quick reference that can be used with the example below being more official
+
+## API details Documentation
+
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/authors```
 
 Method: ```OPTIONS``` ```GET```

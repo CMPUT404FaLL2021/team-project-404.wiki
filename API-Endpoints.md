@@ -324,6 +324,32 @@ Example Response:
     }
 ]
 ```
+
+Method: ```POST```
+
+Description: Create a comment of the post which belongs to this author
+
+Example Response:
+
+```
+{
+        "type": "comment",
+        "author": {
+            "type": "author",
+            "id": "5146cdff-6246-4894-ae0f-6d76e91b5f4b",
+            "displayName": "123",
+            "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/5146cdff-6246-4894-ae0f-6d76e91b5f4b",
+            "host": "http://cmput404-team13-socialapp.herokuapp.com",
+            "github": "",
+            "avatar": null
+        },
+        "comment": "POST test",
+        "contentType": "PLAIN",
+        "published": "2021-11-25T20:16:09.854095Z",
+        "id": "f6da850a-fe82-423d-b75a-e7fcd93015eb"
+        "success": "Updated Successfully"
+}
+```
 ***
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/<uuid:author_id>/posts/<uuid:post_id>/likes/```
 

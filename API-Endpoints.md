@@ -10,27 +10,35 @@ Some endpoints are duplicated to allow trailing slashes to be handled, also ther
 
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/authors```
 
-Method: ```OPTIONS``` ```GET```
+Method:  ```GET```
 
-Description: Get the list of authors
+Description: Get the list of authors and information of Authors
 
 Example Response:
 
 ```
 {
-    "type": "authors",
-    "items": [
-        {
-            "type": "author",
-            "id": "df9b46d4-07cc-4c33-9568-3aa067fe214e",
-            "displayName": "liuhao"
-        },
-        {
-            "type": "author",
-            "id": "b14b0826-a1b5-4459-96ed-86cf6c48a776",
-            "displayName": "Xl"
-        }   
-    ]
+  "type": "authors",
+  "items": [
+    {
+      "type": "author",
+      "id": "f24cb837-9eb6-4b31-add5-325f5dec96f9",
+      "displayName": "team11",
+      "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/f24cb837-9eb6-4b31-add5-325f5dec96f9",
+      "host": "http://cmput404-team13-socialapp.herokuapp.com",
+      "github": "",
+      "avatar": null
+    },
+    {
+      "type": "author",
+      "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+      "displayName": "zack",
+      "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+      "host": "http://cmput404-team13-socialapp.herokuapp.com",
+      "github": "",
+      "avatar": null
+    }
+  ]
 }
 ```
 
@@ -45,9 +53,13 @@ Example Response:
 
 ```
 {
-    "type": "author",
-    "id": "df9b46d4-07cc-4c33-9568-3aa067fe214e",
-    "displayName": "liuhao"
+  "type": "author",
+  "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+  "displayName": "zack",
+  "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+  "host": "http://cmput404-team13-socialapp.herokuapp.com",
+  "github": "",
+  "avatar": null
 }
 ```
 > 
@@ -59,9 +71,13 @@ Example Response:
 
 ```
 {
-    "type": "author",
-    "id": "a8803dd1-f326-4c26-9747-b5509c47d2a9",
-    "displayName": "ddd"
+  "type": "author",
+  "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+  "displayName": "zack",
+  "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+  "host": "http://cmput404-team13-socialapp.herokuapp.com",
+  "github": "",
+  "avatar": null
 }
 ```
 
@@ -79,9 +95,15 @@ Example Response:
     "type": "followers",
     "items": [
         {
-            "type": "author",
-            "id": "33fdc35e-dd31-4ee3-836f-3b498da4b2ed",
-            "displayName": "hbr"
+  
+          "type": "author",
+          "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+          "displayName": "zack",
+          "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+          "host": "http://cmput404-team13-socialapp.herokuapp.com",
+          "github": "",
+          "avatar": null
+
         }
     ]
 }
@@ -98,9 +120,13 @@ Example Response:
 
 ```
 {
-    "type": "author",
-    "id": "33fdc35e-dd31-4ee3-836f-3b498da4b2ed",
-    "displayName": "hbr"
+        "type": "author",
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
 }
 ```
 > 
@@ -143,13 +169,21 @@ Example Response:
     "summary": "Xl wants to follow hbr",
     "actor": {
         "type": "author",
-        "id": "b14b0826-a1b5-4459-96ed-86cf6c48a776",
-        "displayName": "Xl"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     },
     "object": {
         "type": "author",
-        "id": "33fdc35e-dd31-4ee3-836f-3b498da4b2ed",
-        "displayName": "hbr"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     }
 }
 ```
@@ -169,13 +203,21 @@ Example Response:
     "summary": "Xl wants to follow hbr",
     "actor": {
         "type": "author",
-        "id": "b14b0826-a1b5-4459-96ed-86cf6c48a776",
-        "displayName": "Xl"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     },
     "object": {
         "type": "author",
-        "id": "33fdc35e-dd31-4ee3-836f-3b498da4b2ed",
-        "displayName": "hbr"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     }
 }
 ```
@@ -198,9 +240,13 @@ Example Response:
         "contentType": "PLAIN",
         "content": "???",
         "author": {
-            "type": "author",
-            "id": "a8803dd1-f326-4c26-9747-b5509c47d2a9",
-            "displayName": "aaa"
+             "type": "author",
+             "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+             "displayName": "zack",
+             "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+             "host": "http://cmput404-team13-socialapp.herokuapp.com",
+             "github": "",
+             "avatar": null
         },
         "count": 0,
         "comment": [],
@@ -229,8 +275,12 @@ Example Response:
     "content": "???",
     "author": {
         "type": "author",
-        "id": "a8803dd1-f326-4c26-9747-b5509c47d2a9",
-        "displayName": "aaa"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     },
     "count": 0,
     "comment": [],
@@ -256,8 +306,12 @@ Example Response:
     "content": "test post method",
     "author": {
         "type": "author",
-        "id": "a8803dd1-f326-4c26-9747-b5509c47d2a9",
-        "displayName": "ddd"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     },
     "count": 1,
     "comment": [],
@@ -285,8 +339,12 @@ Example Response:
     "content": "test put method",
     "author": {
         "type": "author",
-        "id": "a8803dd1-f326-4c26-9747-b5509c47d2a9",
-        "displayName": "ddd"
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
     },
     "count": 1,
     "comment": [],
@@ -322,9 +380,13 @@ Example Response:
     {
         "type": "comment",
         "author": {
-            "type": "author",
-            "id": "df9b46d4-07cc-4c33-9568-3aa067fe214e",
-            "displayName": "liuhao"
+             "type": "author",
+             "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+             "displayName": "zack",
+             "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+             "host": "http://cmput404-team13-socialapp.herokuapp.com",
+             "github": "",
+             "avatar": null
         },
         "comment": "hello, aaa",
         "contentType": "PLAIN",
@@ -374,11 +436,13 @@ Example Response:
         "summary": "zack likes your post.",
         "type": "Like",
         "author": {
-            "type": "author",
-            "id": "e4993c28-d07b-45d8-ab1f-7883187b18dd",
-            "displayName": "zack",
-            "url": "http://cmput404-team13-socialapp.herokuapp.com/author/<django.db.models.fields.UUIDField>",
-            "host": "http://cmput404-team13-socialapp.herokuapp.com"
+             "type": "author",
+             "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+             "displayName": "zack",
+             "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+             "host": "http://cmput404-team13-socialapp.herokuapp.com",
+             "github": "",
+             "avatar": null
         },
         "object": "df53d3ec-7bad-4017-8dd7-d7137cecd29d"
     }
@@ -403,11 +467,13 @@ Example Response:
         "contentType": "PLAIN",
         "content": "test4test",
         "author": {
-            "type": "author",
-            "id": "8bd63e05-7d89-4157-aa6f-7017108c953b",
-            "displayName": "hbr",
-            "url": "http://cmput404-team13-socialapp.herokuapp.com/author/<django.db.models.fields.UUIDField>",
-            "host": "http://cmput404-team13-socialapp.herokuapp.com"
+             "type": "author",
+             "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+             "displayName": "zack",
+             "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+             "host": "http://cmput404-team13-socialapp.herokuapp.com",
+             "github": "",
+             "avatar": null
         },
         "count": 0,
         "comment": [],
@@ -439,11 +505,13 @@ Example Response:
             "contentType": "PLAIN",
             "content": "????",
             "author": {
-                "type": "author",
-                "id": "e4993c28-d07b-45d8-ab1f-7883187b18dd",
-                "displayName": "zack",
-                "url": "http://cmput404-team13-socialapp.herokuapp.com/author/<django.db.models.fields.UUIDField>",
-                "host": "http://cmput404-team13-socialapp.herokuapp.com"
+                  "type": "author",
+                  "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+                  "displayName": "zack",
+                  "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+                  "host": "http://cmput404-team13-socialapp.herokuapp.com",
+                  "github": "",
+                  "avatar": null
             },
             "count": 0,
             "comment": [],

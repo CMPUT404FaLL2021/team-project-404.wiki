@@ -86,7 +86,7 @@ URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/{uuid:author_
 
 Method:  ```GET``` 
 
-Description: Get all followers of this author
+Description: Get all followers of this author(if author_id is remote author, then it will return only the LOCAL followers of the author)
 
 Example Response:
 

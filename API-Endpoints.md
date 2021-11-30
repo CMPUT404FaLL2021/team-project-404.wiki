@@ -169,7 +169,7 @@ Method:  ```POST```
 
 Description: Let this author(author_id) send friend request to the author being followed (follows_id)
 ```author_id: author from remote server```
-```follower_id: author in our server```
+```follows_id: author in our server```
 
 Example Response:
 ```

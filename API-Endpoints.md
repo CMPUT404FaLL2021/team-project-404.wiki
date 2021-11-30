@@ -196,40 +196,6 @@ Example Response:
     }
 }
 ```
-***
-
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/{uuid:author_id}/posts/```
-
-Method:  ```POST``` 
-
-Description: Let this author(author_id) follows the follower(follows_id)
-
-Example Response:
-
-```
-{
-    "type": "Follow",
-    "summary": "Xl wants to follow hbr",
-    "actor": {
-        "type": "author",
-        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
-        "displayName": "zack",
-        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
-        "host": "http://cmput404-team13-socialapp.herokuapp.com",
-        "github": "",
-        "avatar": null
-    },
-    "object": {
-        "type": "author",
-        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
-        "displayName": "zack",
-        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
-        "host": "http://cmput404-team13-socialapp.herokuapp.com",
-        "github": "",
-        "avatar": null
-    }
-}
-```
 
 ***
 URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/{uuid:author_id}/posts/```

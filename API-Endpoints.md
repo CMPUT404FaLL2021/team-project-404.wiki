@@ -114,9 +114,7 @@ URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/{uuid:author_
 
 Method:  ```GET``` 
 
-Description: Get the profile of the specific follower of this author by the follower’s id
--> author_id: author in our server
--> follower_id: author in our server or remote server
+Description: Get the profile of the specific follower of this author by the follower’s id (author_id: author in our server; follower_id: author in our server or remote server)
 
 Example Response:
 
@@ -134,9 +132,7 @@ Example Response:
 > 
 Method:  ```PUT``` 
 
-Description: Add a follower by his/her id to the author
--> author_id: author in our server
--> follower_id: author from remote server
+Description: Add a follower by his/her id to the author (author_id: author in our server; follower_id: author from remote server)
 
 Example Response:
 
@@ -150,9 +146,7 @@ Example Response:
 
 Method:  ```DELETE``` 
 
-Description: Delete a follower of this author
--> author_id: author in our server
--> follower_id: author from remote server
+Description: Delete a follower of this author (author_id: author in our server; follower_id: author from remote server)
 
 Example Response:
 

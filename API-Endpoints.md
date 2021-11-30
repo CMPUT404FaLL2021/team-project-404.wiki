@@ -168,8 +168,8 @@ URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/author/{uuid:author_
 Method:  ```POST``` 
 
 Description: Let this author(author_id) follows the follower (follows_id)
-'''author_id: author in our server'''
-'''follower_id: author from remote server'''
+```author_id: author in our server```
+```follower_id: author from remote server```
 
 Example Response:
 ```

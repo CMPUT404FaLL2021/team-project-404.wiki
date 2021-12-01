@@ -512,13 +512,75 @@ Example Response:
 
 Method: ```POST```
 
-Description: Add post/like/friend request/ message in this author's inbox
+Description: Add post/like/friend request message in this author's inbox
 
 Example Response:
 
 ```
 {
-    "message": "Success"
+            "type": "post",
+            "title": "test inbox",
+            "id": "42f4daad-4bbd-4de4-9435-84556a85c940",
+            "description": "no",
+            "contentType": "PLAIN",
+            "content": "????",
+            "author": {
+                  "type": "author",
+                  "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+                  "displayName": "zack",
+                  "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+                  "host": "http://cmput404-team13-socialapp.herokuapp.com",
+                  "github": "",
+                  "avatar": null
+            },
+            "count": 0,
+            "comment": [],
+            "published": "2021-11-24T15:22:19.731052Z",
+            "visibility": "FRIENDS",
+            "unlisted": false
+            "message": "success"
+        }
+```
+```
+{
+        "summary": "zack likes your post.",
+        "type": "like",
+        "author": {
+             "type": "author",
+             "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+             "displayName": "zack",
+             "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+             "host": "http://cmput404-team13-socialapp.herokuapp.com",
+             "github": "",
+             "avatar": null
+        },
+        "object": "df53d3ec-7bad-4017-8dd7-d7137cecd29d"
+        "message": "success"
+}
+```
+```
+{
+    "type": "follow",
+    "summary": "Xl wants to follow hbr",
+    "actor": {
+        "type": "author",
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
+    },
+    "object": {
+        "type": "author",
+        "id": "b5359bf3-3001-486a-b873-975a12d9a2da",
+        "displayName": "zack",
+        "url": "http://cmput404-team13-socialapp.herokuapp.com/api/author/b5359bf3-3001-486a-b873-975a12d9a2da",
+        "host": "http://cmput404-team13-socialapp.herokuapp.com",
+        "github": "",
+        "avatar": null
+    }
+    "message": "success"
 }
 ```
 ***

@@ -550,22 +550,3 @@ Example Response:
 }
 ```
 ***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/add_post/<uuid:author_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/select_views/<uuid:author_id>/<uuid:post_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/edit_post/<uuid:author_id>/<uuid:edit_post_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/show_post/<uuid:author_id>/<uuid:show_post_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/edit_profile/<uuid:author_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/main_page/<uuid:author_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/my_followers/<uuid:author_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/my_follows/<uuid:author_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/my_friends/<uuid:author_id>/```
-***
-URL: ```https://cmput404-team13-socialapp.herokuapp.com/api/```

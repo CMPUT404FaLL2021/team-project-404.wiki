@@ -1,5 +1,5 @@
 ### How to run Test
 
 ```
->$ python manage.py test tests.py
+>$ python3 manage.py test
 ```
